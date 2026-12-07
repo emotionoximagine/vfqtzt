@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.local
+.DS_Store
+.codex-checkpoints/
+.runtime/
+submission/video/build/
+submission/video/*.mp4
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+data/test-integration-*.db
